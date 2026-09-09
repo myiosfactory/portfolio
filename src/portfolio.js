@@ -262,8 +262,13 @@ const bigProjects = {
     {
       image: require("./assets/images/work_projects/agent37.png"),
       projectName: "Agent37",
-      projectDesc:
-        "Agent37 is built around how real estate agents actually work. It keeps every buyer, seller, and vendor in one place, shareable with your team in real time. Track buyer search criteria, notes, and closing details with reminders. Give each listing a dedicated seller workspace for photos, inspection reports, and vendor event tracking. Invite team members with view or edit access, with updates syncing instantly for everyone. See all vendor events across listings in one calendar, and call, text, or email vendors directly from the app. Compare closed deals year-on-year by price, days on market, and price per square foot."
+      projectDesc: "Agent37 is built around how real estate agents actually work. It keeps every buyer, seller, and vendor in one place, shareable with your team in real time. Track buyer search criteria, notes, and closing details with reminders. Give each listing a dedicated seller workspace for photos, inspection reports, and vendor event tracking. Invite team members with view or edit access, with updates syncing instantly for everyone. See all vendor events across listings in one calendar, and call, text, or email vendors directly from the app. Compare closed deals year-on-year by price, days on market, and price per square foot.",
+      footerLink: [
+        {
+          name: "App Store",
+          url: "https://apps.apple.com/us/app/agent37/id6752594969"
+        }
+      ]
     },
     {
       image: require("./assets/images/work_projects/avimaps.png"),
